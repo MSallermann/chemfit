@@ -12,7 +12,7 @@ from chemfit.abstract_objective_function import (
 )
 
 
-class Root_:  # noqa: N801
+class Root_:
     """Sentinel denoting the caller-supplied input to the root component."""
 
 
